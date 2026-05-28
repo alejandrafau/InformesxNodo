@@ -1,0 +1,205 @@
+fecha,servicio,dataset_id,title,organization_name,agent,categoria,hits
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,35
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,2
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,java,apps_autor,1
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,481
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,742
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,4
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,16
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,turnitin,otros_rastreadores,1
+2025-01-01 00:00:00.000000,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,5
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,2
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googledocs,apps_autor,1
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,4
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,685
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,738
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,4
+2025-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,3
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,barkrowler,otros_rastreadores,37
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,2
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,431
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,617
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,4
+2025-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,turnitin,otros_rastreadores,1
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,facebookexternalhit,utilidades,4
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,616
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,490
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,40
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,13
+2025-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,4
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,curl,apps_autor,8
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,google-read-aloud,utilidades,9
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,1253
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,1318
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,8
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,scrapy,apps_autor,2
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,1
+2025-05-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,8
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,14
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,google-read-aloud,utilidades,9
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,814
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,904
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,netestate ne crawler,otros_rastreadores,6
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,3
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,67
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,scrapy,apps_autor,1
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,2
+2025-06-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,3
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,axios,apps_autor,1
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,google-read-aloud,utilidades,3
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,559
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,479
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,25
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,6
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,scrapy,apps_autor,1
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,12
+2025-07-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,2
+2025-07-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,304
+2025-07-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,2
+2025-07-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,scrapy,apps_autor,1
+2025-07-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,whatsapp,utilidades,2
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,1
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,google-read-aloud,utilidades,6
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,4
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,725
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,655
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,1
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,3
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,1
+2025-08-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,5
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,26
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,meta-externalagent,rastreadores_IA,6
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,544
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,no identificado,,1
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,otro bot,otros_rastreadores,1
+2025-08-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,3
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,323
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,3
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,632
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,microsoft.data.mashup,apps_autor,6
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,675
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,2
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,5
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,46
+2025-09-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,1
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,341
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,google-read-aloud,utilidades,6
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,1
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,microsoft.data.mashup,apps_autor,1
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,515
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,5
+2025-09-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,58
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,57
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,10
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,558
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,3167
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,3
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,5
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,14
+2025-10-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,1
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,39
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,google-read-aloud,utilidades,3
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googledocs,apps_autor,1
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,1
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,meta-externalagent,rastreadores_IA,2
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,2855
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,no identificado,,10
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,5
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,17
+2025-10-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,whatsapp,utilidades,2
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,26
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,claude-user/1.0,agentes_IA,1
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,45
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,447
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,5797
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,2
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,5
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,2
+2025-11-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,10
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,11
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,22
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,5111
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,no identificado,,2
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,otro bot,otros_rastreadores,1
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,2
+2025-11-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,10
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,axios,apps_autor,1
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,493
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,facebookexternalhit,utilidades,97
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,8
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,388
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,802
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,16
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,5
+2025-12-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,40
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,517
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,facebookexternalhit,utilidades,97
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,11
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,548
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,otro bot,otros_rastreadores,2
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,5
+2025-12-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,51
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,154
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,facebookexternalhit,utilidades,4
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,20
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,221
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,606
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,25
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,4
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,29
+2026-01-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,3
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,191
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,google-read-aloud,utilidades,3
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,11
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,meta-externalagent,rastreadores_IA,1
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,500
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,no identificado,,1
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,otro bot,otros_rastreadores,12
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,4
+2026-01-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,24
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,axios,apps_autor,1
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,bytespider,otros_rastreadores,75
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,15
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,meta-externalagent,rastreadores_IA,196
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,370
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,otro bot,otros_rastreadores,11
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,proximic,otros_rastreadores,3
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,5
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,tiktokspider,utilidades,18
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,turnitin,otros_rastreadores,17
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,velenpublicwebcrawler,otros_rastreadores,17
+2026-02-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,1
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,bytespider,otros_rastreadores,79
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,1
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,227
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,otro bot,otros_rastreadores,12
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,5
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,tiktokspider,utilidades,4
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,velenpublicwebcrawler,otros_rastreadores,17
+2026-02-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,whatsapp,utilidades,2
+2026-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,axios,apps_autor,1
+2026-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,6
+2026-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,112
+2026-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,1
+2026-03-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,1
+2026-03-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,75
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,claude-user/1.0,agentes_IA,3
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,facebookexternalhit,utilidades,8
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,googleother,otros_rastreadores,6
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,navegador,,1064
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,no identificado,,4
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,node,apps_autor,6
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,python,apps_autor,3
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,turnitin,otros_rastreadores,56
+2026-04-01,portal,produccion_6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5,Precios Claros - Base SEPA,produccion,whatsapp,utilidades,1
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,google-read-aloud,utilidades,3
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,googleother,otros_rastreadores,4
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,navegador,,806
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,no identificado,,4
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,python,apps_autor,3
+2026-04-01,portal,produccion_e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e,Precios Claros - SEPA Mayorista,produccion,turnitin,otros_rastreadores,7

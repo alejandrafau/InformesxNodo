@@ -1,0 +1,16 @@
+{
+  "name": "informesxnodo",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.mjs",
+    "fetch-fonts": "node scripts/fetch-fonts.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "csv-parse": "^5.5.6",
+    "d3": "^7.9.0",
+    "jsdom": "^24.1.0"
+  }
+}

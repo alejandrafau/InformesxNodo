@@ -1,0 +1,24 @@
+# Claude
+CLAUDE.md
+
+# Dependencies
+node_modules/
+
+# Generated output
+output/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
