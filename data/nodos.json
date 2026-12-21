@@ -1,0 +1,116 @@
+{
+  "_fuente": "title de https://www.datos.gob.ar/api/3/action/organization_list?all_fields=true (2026-10-21)",
+  "titulos": {
+    "aaip": "Agencia de Acceso a la Información Pública (AAIP)",
+    "acumar": "Autoridad de Cuenca Matanza Riachuelo (ACUMAR)",
+    "agroindustria": "Secretaría de Agricultura, Ganadería y Pesca",
+    "ambiente": "Subsecretaría de Ambiente",
+    "arsat": "Empresa Argentina de Soluciones Satelitales (ARSAT)",
+    "cultura": "Secretaría de Cultura",
+    "defensa": "Ministerio de Defensa",
+    "desarrollo-social": "Ex Ministerio de Desarrollo Social",
+    "deyen": "Dirección Nacional de Información y Estudios (DNIYES)",
+    "dine": "Dirección Nacional Electoral (DINE)",
+    "educacion": "Secretaría de Educación",
+    "enacom": "Ente Nacional de Comunicaciones (ENACOM)",
+    "enargas": "Ente Nacional Regulador del Gas (ENARGAS)",
+    "energia": "Secretaría de Energía",
+    "exterior": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+    "generos": "Subsecretaría de Protección contra la Violencia de Género",
+    "habitat": "Subsecretaría de Integración Socio Urbana",
+    "ign": "Instituto Geográfico Nacional (IGN)",
+    "incaa": "Instituto Nacional de Cine y Artes Audiovisuales (INCAA)",
+    "indec": "Instituto Nacional de Estadística y Censos (INDEC)",
+    "interior": "Ministerio del Interior",
+    "inti": "Instituto Nacional de Tecnología Industrial (INTI)",
+    "jgm": "Jefatura de Gabinete de Ministros (JGM)",
+    "justicia": "Ministerio de Justicia",
+    "mincyt": "Subsecretaría de Ciencia y Tecnología",
+    "mineria": "Secretaría de Minería",
+    "obras": "Secretaría de Obras Públicas",
+    "otros": "Otros Organismos",
+    "pami": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI)",
+    "produccion": "Secretaría de Industria, Comercio y de la Pequeña y Mediana Empresa",
+    "renaper": "Registro Nacional de las Personas (RENAPER)",
+    "salud": "Ministerio de Salud",
+    "sedronar": "Secretaría de Políticas Integrales sobre Drogas de la Nación Argentina (SEDRONAR)",
+    "seguridad": "Ministerio de Seguridad",
+    "shn": "Servicio de Hidrografía Naval",
+    "smn": "Servicio Meteorológico Nacional (SMN)",
+    "spu": "Ex Secretaría de Políticas Universitarias",
+    "ssn": "Superintendencia de Seguros de la Nación",
+    "sspm": "Subsecretaría de Programación Macroeconómica",
+    "sspre": "Subsecretaría de Presupuesto",
+    "ssprys": "Subsecretaría de Programación Microeconómica",
+    "trabajo": "Secretaría de Trabajo, Empleo y Seguridad Social",
+    "transporte": "Secretaría de Transporte",
+    "turismo": "Subsecretaría de Turismo"
+  },
+  "reasignar": {
+    "desarrollo-social_0d022767-9390-486a-bff4-ba53b85d730e": {
+      "nodo": "habitat",
+      "antes": "desarrollo-social",
+      "title": "Registro Nacional de Barrios Populares"
+    },
+    "desarrollo-social_3767bc2b-1a9b-4270-83ad-0cddefbcbe0f": {
+      "nodo": "habitat",
+      "antes": "desarrollo-social",
+      "title": "Proyectos de integración socio urbana"
+    },
+    "desarrollo-social_3a2bd43d-e72d-487a-ba94-d19f299dfbb1": {
+      "nodo": "habitat",
+      "antes": "desarrollo-social",
+      "title": "Factores de Riesgo en Barrios Populares del Gran Buenos Aires"
+    },
+    "desarrollo-social_061c8da2-dc88-4774-b55e-5a3e04b00f59": {
+      "nodo": "salud",
+      "antes": "desarrollo-social",
+      "title": "Compras COVID-19"
+    },
+    "desarrollo-social_abdbf19f-e388-4393-933f-316216611e8c": {
+      "nodo": "habitat",
+      "antes": "desarrollo-social",
+      "title": "Listado de participantes de los Sorteos Mi Pieza"
+    },
+    "dine_9": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2023"
+    },
+    "dine_5": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2015"
+    },
+    "dine_8": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2021"
+    },
+    "dine_7": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2019"
+    },
+    "dine_6": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2017"
+    },
+    "dine_3": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2011"
+    },
+    "dine_4": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2013"
+    },
+    "dine_10": {
+      "nodo": "interior",
+      "antes": "dine",
+      "title": "Resultados Provisionales Elecciones 2025"
+    }
+  }
+}

@@ -23,25 +23,39 @@ export const CHART_DESCRIPTIONS = {
   "area-non-organic": "Cantidad de consultas hechas por rastreadores",
   "dist-organic":     "Evolución de la distribución de las consultas de origen orgánico",
   "dist-non-organic": "Evolución de la distribución de las consultas de rastreadores",
+  "bar-organic":      "Datasets con mayor volumen de consultas orgánicas en el período",
+  "bar-non-organic":  "Datasets con mayor volumen de consultas de rastreadores en el período",
 };
 
 export const CATEGORIA_LABELS = {
   "":                   "Navegadores",
+  "navegador":          "Navegadores",
+  "no_identificado":    "No identificados",
   "apps_autor":         "Apps de autor",
   "utilidades":         "Utilidades",
   "otros_rastreadores": "Otros rastreadores",
   "rastreadores_IA":    "Rastreadores IA",
   "agentes_IA":         "Agentes IA",
+  "empresas_iniciativas_locales": "Empresas e iniciativas locales",
+  "iniciativas_internacionales":  "Iniciativas internacionales",
 };
 
-export const CATEGORIAS_ORGANICAS = ["", "apps_autor", "utilidades", "agentes_IA"];
+// "" es el formato viejo (navegador + no identificado juntos); los gráficos sólo muestran las presentes
+export const CATEGORIAS_ORGANICAS = [
+  "", "navegador", "no_identificado", "apps_autor", "utilidades", "agentes_IA",
+  "empresas_iniciativas_locales", "iniciativas_internacionales",
+];
 export const CATEGORIAS_NO_ORGANICAS = ["otros_rastreadores", "rastreadores_IA"];
 
 export const CATEGORIA_COLORS_ORG = {
   "":           "#039BE5",
+  "navegador":       "#039BE5",
+  "no_identificado": "#9284BE",
   "apps_autor": "#2E7D33",
   "utilidades": "#F79D00",
   "agentes_IA": "#EC407A",
+  "empresas_iniciativas_locales": "#50B7B2",
+  "iniciativas_internacionales":  "#3A3796",
 };
 
 export const CATEGORIA_COLORS_NO_ORG = {

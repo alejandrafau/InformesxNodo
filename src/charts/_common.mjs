@@ -87,6 +87,7 @@ export function drawYAxis(group, yScale, opts = {}) {
     fontSize = 11,
     color = PONCHO_COLORS.textMuted,
     ticks = 5,
+    tickValues = null,
   } = opts;
 
   let tickFormat;
@@ -102,6 +103,7 @@ export function drawYAxis(group, yScale, opts = {}) {
     .tickFormat(tickFormat)
     .tickSizeOuter(0)
     .tickSizeInner(4);
+  if (tickValues) axis.tickValues(tickValues);
   const g = group.call(axis);
   g.selectAll("line").attr("stroke", color);
   g.selectAll("path").attr("stroke", "none");
@@ -116,10 +118,10 @@ export function drawYAxis(group, yScale, opts = {}) {
  * Grilla horizontal sutil.
  */
 export function drawYGrid(group, yScale, innerWidth, opts = {}) {
-  const { ticks = 5 } = opts;
+  const { ticks = 5, tickValues = null } = opts;
   group
     .selectAll("line.y-grid")
-    .data(yScale.ticks(ticks))
+    .data(tickValues ?? yScale.ticks(ticks))
     .enter()
     .append("line")
     .attr("class", "y-grid")

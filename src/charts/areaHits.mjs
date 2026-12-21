@@ -68,15 +68,17 @@ async function renderAreaHits(opts, { organic, label }) {
     endMonth = null,
     display = "joint",
     outputPath,
+    csvPath,
   } = opts;
 
-  const rows = await loadData();
+  const rows = await loadData(csvPath);
   const filtered = filterRows(rows, { servicio, organizations, datasets, startMonth, endMonth });
   const scoped = organic ? filterOrganic(filtered) : filterNonOrganic(filtered);
   if (scoped.length === 0) throw new Error("No hay datos para los filtros especificados.");
 
-  const months = uniqueMonths(scoped);
-  const categorias = organic ? CATEGORIAS_ORGANICAS : CATEGORIAS_NO_ORGANICAS;
+  const months = uniqueMonths(filtered);
+  const presentes = new Set(scoped.map((r) => r.categoria));
+  const categorias = (organic ? CATEGORIAS_ORGANICAS : CATEGORIAS_NO_ORGANICAS).filter((c) => presentes.has(c));
   const colorsMap = organic ? CATEGORIA_COLORS_ORG : CATEGORIA_COLORS_NO_ORG;
   const series = buildStacked(scoped, months, categorias);
   const includeYear = shouldIncludeYear(months);

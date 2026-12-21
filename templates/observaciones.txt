@@ -1,0 +1,3 @@
+A partir de agosto/septiembre se crearon las categorías "empresas e iniciativas locales" e "iniciativas internacionales" como parte de las consultas orgánicas. Antes de ese período, las consultas de este tipo, si bien existían, formaban parte de las consultas no identificadas o de navegador.
+
+A tomar en consideración que se considera consulta orgánica a consultas que se supone implican un uso intencional de los datos, las no orgánicas implican una consulta indiscriminada con fines de indexación.
